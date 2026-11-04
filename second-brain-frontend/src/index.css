@@ -1,0 +1,1779 @@
+/* =========================================================
+   SECOND BRAIN
+   Global stylesheet
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+html {
+  background: #f6f8fb;
+}
+
+body {
+  min-height: 100vh;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background: #f6f8fb;
+  color: #172033;
+
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+  
+
+
+input,
+textarea,
+button {
+  outline: none;
+}
+
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+
+  background: #f6f8fb;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+
+  padding: 36px 42px;
+
+  background: #f6f8fb;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+
+  flex-shrink: 0;
+
+  padding: 24px 16px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #111827;
+  color: #ffffff;
+}
+
+.sidebar-brand {
+  min-height: 52px;
+
+  padding: 0 10px 20px;
+  margin-bottom: 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.sidebar-logo {
+  width: 27px;
+  height: 27px;
+
+  flex-shrink: 0;
+
+  object-fit: contain;
+}
+
+.sidebar-brand h1 {
+  margin: 0;
+
+  color: #f8fafc;
+
+  font-size: 18px;
+  font-weight: 650;
+
+  letter-spacing: -0.35px;
+  line-height: 1;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.sidebar-nav button {
+  width: 100%;
+
+  padding: 11px 12px;
+
+  display: flex;
+  align-items: center;
+
+  border: 0;
+  border-radius: 9px;
+
+  background: transparent;
+  color: #94a3b8;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  text-align: left;
+
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.sidebar-nav button:hover {
+  background: rgba(255, 255, 255, 0.055);
+  color: #f8fafc;
+}
+
+.sidebar-nav button.active {
+  background: #273244;
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   GENERIC TYPOGRAPHY
+========================================================= */
+
+.content h2 {
+  margin: 0;
+
+  color: #0f172a;
+
+  font-size: 28px;
+  font-weight: 700;
+
+  line-height: 1.2;
+  letter-spacing: -0.65px;
+}
+
+.content h3 {
+  color: #172033;
+
+  font-size: 17px;
+  font-weight: 650;
+}
+
+
+/* =========================================================
+   CHAT PAGE
+========================================================= */
+
+.chat-page {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto;
+}
+
+.chat-page-header {
+  margin-bottom: 20px;
+}
+
+.chat-page-header h2 {
+  margin-bottom: 6px;
+}
+
+.chat-page-header p {
+  color: #64748b;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   CHAT
+========================================================= */
+
+.chat {
+  width: 100%;
+  height: calc(100vh - 145px);
+  min-height: 560px;
+
+  display: flex;
+  flex-direction: column;
+
+  position: relative;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e6eaf0;
+  border-radius: 20px;
+
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.02),
+    0 12px 32px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================================
+   CHAT WELCOME
+========================================================= */
+
+.chat-empty {
+  justify-content: space-between;
+}
+
+.chat-welcome {
+  flex: 1;
+
+  padding: 48px 40px 32px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.chat-welcome-icon {
+  width: 70px;
+  height: 70px;
+
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    #edf4ff,
+    #f5f1ff
+  );
+
+  font-size: 32px;
+}
+
+.chat-welcome h1 {
+  margin-bottom: 9px;
+
+  color: #0f172a;
+
+  font-size: 31px;
+  font-weight: 700;
+
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+}
+
+.chat-welcome > p {
+  width: 100%;
+  max-width: 500px;
+
+  color: #64748b;
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   CHAT SUGGESTIONS
+========================================================= */
+
+.chat-suggestions {
+  width: 100%;
+  max-width: 760px;
+
+  margin-top: 34px;
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.suggestion-card {
+  width: 100%;
+  min-height: 90px;
+
+  padding: 16px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  border: 1px solid #e6eaf0;
+  border-radius: 15px;
+
+  background: #ffffff;
+  color: #172033;
+
+  text-align: left;
+
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.suggestion-card:hover {
+  transform: translateY(-2px);
+
+  border-color: #d7deea;
+
+  box-shadow:
+    0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.suggestion-icon {
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: #eff6ff;
+  color: #2563eb;
+
+  font-size: 19px;
+}
+
+.suggestion-card:nth-child(2) .suggestion-icon {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.suggestion-card:nth-child(3) .suggestion-icon {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.suggestion-card:nth-child(4) .suggestion-icon {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.suggestion-content {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.suggestion-content strong {
+  color: #172033;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.suggestion-content small {
+  color: #7c8799;
+
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.suggestion-arrow {
+  flex-shrink: 0;
+
+  color: #a8b0bd;
+
+  font-size: 19px;
+
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.suggestion-card:hover .suggestion-arrow {
+  color: #2563eb;
+
+  transform: translateX(2px);
+}
+
+
+/* =========================================================
+   CHAT MESSAGES
+========================================================= */
+
+.message-list {
+  flex: 1;
+
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 16px;
+
+  overflow-y: auto;
+
+  scroll-behavior: smooth;
+}
+
+.message {
+  max-width: 72%;
+
+  padding: 12px 16px;
+
+  border-radius: 15px;
+
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.message strong {
+  display: block;
+
+  margin-bottom: 4px;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  opacity: 0.7;
+}
+
+.message p {
+  margin: 0;
+}
+
+.message.user {
+  align-self: flex-end;
+
+  background: #2563eb;
+  color: #ffffff;
+
+  border-bottom-right-radius: 5px;
+}
+
+.message.assistant {
+  align-self: flex-start;
+
+  background: #f4f6f8;
+  color: #1e293b;
+
+  border: 1px solid #edf0f3;
+  border-bottom-left-radius: 5px;
+}
+
+
+/* =========================================================
+   CHAT THINKING
+========================================================= */
+
+.thinking {
+  margin: 0 30px 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 4px;
+
+  color: #64748b;
+}
+
+.thinking span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #94a3b8;
+
+  animation: thinking 1.2s infinite ease-in-out;
+}
+
+.thinking span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.thinking span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.thinking small {
+  margin-left: 5px;
+
+  font-size: 11px;
+}
+
+@keyframes thinking {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  30% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   CHAT INPUT
+========================================================= */
+
+.chat form {
+  margin: 0 20px 20px;
+
+  padding: 7px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  border: 1px solid #dfe4eb;
+  border-radius: 16px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 5px 18px rgba(15, 23, 42, 0.055);
+
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.chat form:focus-within {
+  border-color: #aebfe6;
+
+  box-shadow:
+    0 5px 22px rgba(37, 99, 235, 0.08);
+}
+
+.chat form input {
+  flex: 1;
+  min-width: 0;
+
+  height: 44px;
+
+  padding: 0 12px;
+
+  border: 0;
+
+  background: transparent;
+  color: #172033;
+
+  font-size: 14px;
+}
+
+.chat form input::placeholder {
+  color: #9ca7b7;
+}
+
+.chat form button {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  border-radius: 12px;
+
+  background: rgb(16, 52, 124);
+  color: #ffffff;
+
+  font-weight: 600;
+
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.chat form button:hover:not(:disabled) {
+  background: rgb(16, 52, 124);
+
+  transform: translateY(-1px);
+}
+
+.chat form button:disabled {
+  cursor: not-allowed;
+
+  opacity: 0.5;
+}
+
+
+/* =========================================================
+   JOURNAL PAGE
+========================================================= */
+
+.journal-page {
+  width: 100%;
+  max-width: 1180px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================================
+   JOURNAL HEADER
+========================================================= */
+
+.journal-header {
+  min-height: 58px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.journal-header-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.journal-header h2 {
+  margin-bottom: 5px;
+}
+
+.journal-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.journal-header-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.journal-count {
+  height: 40px;
+  padding: 0 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #e4e8ee;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #172033;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.journal-count strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.journal-count span {
+  color: #7c8799;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.journal-new-button {
+  height: 40px;
+  min-height: 40px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 0;
+  border-radius: 10px;
+  background: rgb(16, 52, 124);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: 0 3px 8px rgba(37,99,235,.18);
+  transition: background-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+
+.journal-new-button:hover {
+  background: rgb(16, 52, 124);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 12px rgba(37,99,235,.22);
+}
+
+.journal-new-button:active {
+  background: rgb(16, 52, 124);
+  transform: translateY(0);
+}
+
+.journal-new-button-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* =========================================================
+   JOURNAL EDITOR ACTIONS
+========================================================= */
+
+.journal-editor-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+}
+
+.journal-close-entry {
+  width: 32px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5e9ef;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #64748b;
+  font-size: 20px;
+  line-height: 1;
+  box-shadow: none;
+}
+
+.journal-close-entry:hover:not(:disabled) {
+  background: #f8fafc;
+  border-color: #d8dee8;
+  color: #0f172a;
+}
+
+.journal-close-entry:disabled {
+  cursor: not-allowed;
+  opacity: .5;
+}
+
+
+.journal-delete-button {
+  height: 32px;
+
+  padding: 0 10px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  border: 1px solid #fee2e2;
+  border-radius: 8px;
+
+  background: #ffffff;
+  color: #dc2626;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.journal-delete-button:hover:not(:disabled) {
+  background: #fef2f2;
+
+  border-color: #fecaca;
+
+  color: #b91c1c;
+}
+
+.journal-delete-button:disabled {
+  cursor: not-allowed;
+
+  opacity: 0.55;
+}
+
+.journal-delete-button svg {
+  flex-shrink: 0;
+}
+
+.delete-spinner {
+  width: 12px;
+  height: 12px;
+
+  border: 2px solid #fecaca;
+  border-top-color: #dc2626;
+
+  border-radius: 50%;
+
+  animation: journal-spin 0.7s linear infinite;
+}
+
+/* =========================================================
+   JOURNAL WORKSPACE
+========================================================= */
+
+.journal-workspace {
+  width: 100%;
+  height: calc(100vh - 145px);
+  min-height: 600px;
+
+  display: grid;
+
+  grid-template-columns: 310px minmax(0, 1fr);
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e9ef;
+  border-radius: 20px;
+
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.02),
+    0 12px 32px rgba(15, 23, 42, 0.035);
+}
+
+
+/* =========================================================
+   JOURNAL LEFT PANEL
+========================================================= */
+
+.journal-sidebar {
+  min-width: 0;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #fafbfc;
+
+  border-right: 1px solid #e7ebf0;
+}
+
+.journal-sidebar-header {
+  height: 82px;
+
+  flex-shrink: 0;
+
+  padding: 18px 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #e7ebf0;
+}
+
+.journal-sidebar-header h3 {
+  margin: 3px 0 0;
+
+  color: #172033;
+
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.journal-eyebrow {
+  display: block;
+
+  color: #9aa4b3;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  line-height: 1;
+
+  letter-spacing: 0.13em;
+}
+
+.journal-total {
+  min-width: 27px;
+  height: 27px;
+
+  padding: 0 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 8px;
+
+  background: #edf1f5;
+  color: #64748b;
+
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.journal-list-container {
+  flex: 1;
+  min-height: 0;
+
+  overflow-y: auto;
+}
+
+
+/* =========================================================
+   JOURNAL LIST
+========================================================= */
+
+.journal-list {
+  width: 100%;
+
+  padding: 9px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.journal-item {
+  width: 100%;
+
+  padding: 13px 12px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  background: transparent;
+  color: inherit;
+
+  text-align: left;
+
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.journal-item:hover {
+  background: #ffffff;
+
+  border-color: #e5e9ef;
+}
+
+.journal-item.active {
+  background: #eef5ff;
+
+  border-color: #d9e7ff;
+}
+
+.journal-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.journal-item h4 {
+  margin: 0 0 5px;
+
+  overflow: hidden;
+
+  color: #172033;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  line-height: 1.3;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.journal-item p {
+  margin: 0;
+
+  overflow: hidden;
+
+  color: #7d8898;
+
+  font-size: 11px;
+  line-height: 1.45;
+
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.journal-item.active h4 {
+  color: #1d4ed8;
+}
+
+.journal-item-arrow {
+  flex-shrink: 0;
+
+  color: #b5bdc8;
+
+  font-size: 18px;
+
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.journal-item:hover .journal-item-arrow {
+  color: #64748b;
+
+  transform: translateX(2px);
+}
+
+.journal-item.active .journal-item-arrow {
+  color: #2563eb;
+}
+
+
+/* =========================================================
+   JOURNAL EMPTY STATE
+========================================================= */
+
+.journal-empty {
+  height: 100%;
+  min-height: 300px;
+
+  padding: 24px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.journal-empty-icon {
+  width: 46px;
+  height: 46px;
+
+  margin-bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+
+  background: #eff6ff;
+  color: #2563eb;
+
+  font-size: 19px;
+}
+
+.journal-empty strong {
+  margin-bottom: 5px;
+
+  color: #172033;
+
+  font-size: 13px;
+}
+
+.journal-empty p {
+  max-width: 180px;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+.journal-retry-button {
+  margin-top: 12px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid #dbe4f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.journal-retry-button:hover {
+  background: #f8fbff;
+  border-color: #c9d8ea;
+}
+
+/* =========================================================
+   JOURNAL LOADING
+========================================================= */
+
+.journal-loading {
+  height: 100%;
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+}
+
+.journal-loading-spinner {
+  width: 22px;
+  height: 22px;
+
+  border: 2px solid #e5e7eb;
+  border-top-color: #2563eb;
+
+  border-radius: 50%;
+
+  animation: journal-spin 0.7s linear infinite;
+}
+
+@keyframes journal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   JOURNAL EDITOR AREA
+========================================================= */
+
+.journal-editor-area {
+  min-width: 0;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff;
+}
+
+.journal-editor-topbar {
+  height: 54px;
+
+  flex-shrink: 0;
+
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #edf0f4;
+}
+
+.journal-editor-status {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  color: #7c8799;
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+}
+
+
+/* =========================================================
+   JOURNAL EDITOR
+========================================================= */
+
+.journal-editor {
+  flex: 1;
+  min-height: 0;
+
+  padding: 36px 42px 26px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff;
+}
+
+.journal-title-input {
+  width: 100%;
+
+  flex-shrink: 0;
+
+  padding: 0 0 18px;
+  margin-bottom: 22px;
+
+  border: 0;
+  border-bottom: 1px solid #edf0f4;
+  border-radius: 0;
+
+  background: transparent;
+  color: #0f172a;
+
+  font-size: 27px;
+  font-weight: 700;
+
+  line-height: 1.25;
+  letter-spacing: -0.6px;
+}
+
+.journal-title-input::placeholder {
+  color: #c2c9d3;
+}
+
+.journal-content-input {
+  width: 100%;
+
+  flex: 1;
+  min-height: 300px;
+
+  padding: 0;
+
+  resize: none;
+
+  border: 0;
+  border-radius: 0;
+
+  background: transparent;
+  color: #334155;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.journal-content-input::placeholder {
+  color: #aeb7c4;
+}
+
+.journal-title-input:disabled,
+.journal-content-input:disabled {
+  opacity: 0.65;
+}
+
+
+/* fallback se non hai ancora messo le classi
+   journal-title-input / journal-content-input */
+
+.journal-editor > input:not(.journal-title-input) {
+  width: 100%;
+
+  padding: 0 0 18px;
+  margin-bottom: 22px;
+
+  border: 0;
+  border-bottom: 1px solid #edf0f4;
+  border-radius: 0;
+
+  background: transparent;
+  color: #0f172a;
+
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.journal-editor > textarea:not(.journal-content-input) {
+  width: 100%;
+
+  flex: 1;
+  min-height: 300px;
+
+  padding: 0;
+
+  resize: none;
+
+  border: 0;
+
+  background: transparent;
+  color: #334155;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+.journal-editor-error {
+  margin: 0 0 12px;
+  color: #dc2626;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   JOURNAL EDITOR FOOTER
+========================================================= */
+
+.journal-editor-footer {
+  flex-shrink: 0;
+
+  margin-top: 20px;
+  padding-top: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  border-top: 1px solid #edf0f4;
+}
+
+.journal-character-count {
+  color: #9aa4b3;
+
+  font-size: 11px;
+}
+
+.journal-editor-footer button,
+.journal-editor > button {
+  min-height: 40px;
+
+  padding: 0 17px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  border: 0;
+  border-radius: 9px;
+
+  background: #2563eb;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  box-shadow:
+    0 3px 8px rgba(37, 99, 235, 0.16);
+
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.journal-editor-footer button:hover:not(:disabled),
+.journal-editor > button:hover:not(:disabled) {
+  background: #1d4ed8;
+
+  transform: translateY(-1px);
+}
+
+.journal-editor-footer button:disabled,
+.journal-editor > button:disabled {
+  cursor: not-allowed;
+
+  background: #cbd5e1;
+
+  box-shadow: none;
+
+  opacity: 0.75;
+}
+
+.save-spinner {
+  width: 13px;
+  height: 13px;
+
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #ffffff;
+
+  border-radius: 50%;
+
+  animation: journal-spin 0.7s linear infinite;
+}
+
+
+/* =========================================================
+   SCROLLBARS
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d5dae1;
+
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #aeb6c2;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+  .content {
+    padding: 28px;
+  }
+
+  .journal-workspace {
+    grid-template-columns: 270px minmax(0, 1fr);
+  }
+
+  .journal-editor {
+    padding: 32px 30px 24px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE / TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+
+    padding: 14px 16px;
+  }
+
+  .sidebar-brand {
+    min-height: auto;
+
+    padding: 0 4px 14px;
+    margin-bottom: 10px;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+
+    overflow-x: auto;
+  }
+
+  .sidebar-nav button {
+    width: auto;
+
+    white-space: nowrap;
+  }
+
+  .content {
+    min-height: auto;
+
+    padding: 22px;
+  }
+
+
+  /* Chat */
+
+  .chat {
+    height: calc(100vh - 210px);
+    min-height: 500px;
+  }
+
+  .chat-welcome {
+    justify-content: flex-start;
+
+    padding: 36px 20px 24px;
+
+    overflow-y: auto;
+  }
+
+  .chat-suggestions {
+    grid-template-columns: 1fr;
+  }
+
+  .message {
+    max-width: 85%;
+  }
+
+
+  /* Journal */
+
+  .journal-workspace {
+    height: auto;
+    min-height: 650px;
+
+    grid-template-columns: 240px minmax(0, 1fr);
+  }
+
+  .journal-editor {
+    padding: 28px 24px 22px;
+  }
+
+  .journal-title-input,
+  .journal-editor > input:not(.journal-title-input) {
+    font-size: 23px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .content {
+    padding: 18px;
+  }
+
+  .content h2 {
+    font-size: 25px;
+  }
+
+
+  /* Chat */
+
+  .chat {
+    height: calc(100vh - 200px);
+
+    border-radius: 16px;
+  }
+
+  .chat-welcome-icon {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 18px;
+
+    font-size: 27px;
+  }
+
+  .chat-welcome h1 {
+    font-size: 25px;
+  }
+
+  .chat-welcome > p {
+    font-size: 13px;
+  }
+
+  .message-list {
+    padding: 18px;
+  }
+
+  .message {
+    max-width: 90%;
+  }
+
+  .chat form {
+    margin: 0 12px 12px;
+  }
+
+
+  /* Journal */
+
+  .journal-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .journal-header-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .journal-count {
+    display: none;
+  }
+
+.journal-workspace {
+    display: flex;
+    flex-direction: column;
+
+    min-height: 720px;
+
+    border-radius: 16px;
+  }
+
+  .journal-sidebar {
+    width: 100%;
+    height: 260px;
+
+    flex: none;
+
+    border-right: 0;
+    border-bottom: 1px solid #e7ebf0;
+  }
+
+  .journal-sidebar-header {
+    height: 68px;
+
+    padding: 14px 16px;
+  }
+
+  .journal-list-container {
+    flex: 1;
+
+    overflow-y: auto;
+  }
+
+  .journal-editor-area {
+    flex: 1;
+    min-height: 460px;
+  }
+
+  .journal-editor-topbar {
+    height: 48px;
+
+    padding: 0 20px;
+  }
+
+  .journal-editor {
+    min-height: 410px;
+
+    padding: 24px 20px 20px;
+  }
+
+  .journal-title-input,
+  .journal-editor > input:not(.journal-title-input) {
+    font-size: 22px;
+  }
+
+  .journal-content-input,
+  .journal-editor > textarea:not(.journal-content-input) {
+    min-height: 250px;
+
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .content {
+    padding: 14px;
+  }
+
+  .sidebar {
+    padding: 12px;
+  }
+
+  .sidebar-brand h1 {
+    font-size: 17px;
+  }
+
+  .chat-welcome {
+    padding: 28px 14px 20px;
+  }
+
+  .suggestion-card {
+    min-height: 76px;
+
+    padding: 13px;
+  }
+
+  .suggestion-content small {
+    display: none;
+  }
+
+  .journal-header p {
+    font-size: 13px;
+  }
+
+  .journal-editor {
+    padding: 22px 16px 18px;
+  }
+
+  .journal-editor-footer {
+    gap: 12px;
+  }
+
+  .journal-character-count {
+    max-width: 110px;
+  }
+}

@@ -1,0 +1,39 @@
+# Segreti e variabili d'ambiente
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# JavaScript
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+
+# Database e backup
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.dump
+*.backup
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Log
+*.log
+logs/

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="72" fill="#111827"/>
+  <g fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left hemisphere -->
+    <path d="M238 72H184l-48 48v48H98l-42 42v58l30 30v62l48 48h50l54-54V72z"/>
+    <!-- Right hemisphere -->
+    <path d="M274 72h54l48 48v48h38l42 42v58l-30 30v62l-48 48h-50l-54-54V72z"/>
+
+    <!-- Left circuits -->
+    <path d="M238 202l-62-62"/>
+    <path d="M238 280h-58l-50-50"/>
+    <path d="M238 350l-54 54"/>
+
+    <!-- Right circuits -->
+    <path d="M274 202l62-62"/>
+    <path d="M274 280h58l50-50"/>
+    <path d="M274 350l54 54"/>
+  </g>
+
+  <g fill="#fff">
+    <circle cx="168" cy="132" r="18"/>
+    <circle cx="164" cy="280" r="18"/>
+    <circle cx="176" cy="412" r="18"/>
+
+    <circle cx="344" cy="132" r="18"/>
+    <circle cx="348" cy="280" r="18"/>
+    <circle cx="336" cy="412" r="18"/>
+  </g>
+</svg>
